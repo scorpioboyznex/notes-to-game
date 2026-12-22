@@ -11,7 +11,7 @@
 ![No account](https://img.shields.io/badge/account-none-22d3ee)
 ![No upload](https://img.shields.io/badge/upload-never-22d3ee)
 
-**[▶ Play it live](https://scorpioboyznex.github.io/notes-to-game/)** · [Banner video](docs/banner-10s-480p.mp4)
+**[▶ Play it live](https://notes-to-game.vercel.app)** · [Mirror (GitHub Pages)](https://scorpioboyznex.github.io/notes-to-game/) · [Banner video](docs/banner-10s-480p.mp4)
 
 </div>
 
