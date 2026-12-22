@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "description": "Paste your notes. Play them in 10 seconds.",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/react": "^19.1.0",
+    "@types/node": "^22.0.0"
+  },
+  "name": "notes-to-game",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "test": "node scripts/test.mjs"
+  },
+  "version": "1.0.0"
+}
