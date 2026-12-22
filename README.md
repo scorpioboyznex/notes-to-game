@@ -2,7 +2,7 @@
 
 ![notes-to-game](docs/hero-banner.webp)
 
-# ⚡ notes-to-game
+# notes—to—game
 
 **Paste your notes. Play them in 10 seconds.**
 
@@ -15,19 +15,21 @@
 
 </div>
 
+![The study desk at 11pm — notes on paper, game cards on the desk](docs/qc-desktop.png)
+
 Paste a word list or short notes. Tap once. You are playing a study game — on your phone, in your browser, with **no account, no API key, no upload, no ads**.
 
-## 🎮 Three games, one deck
+## Three games, one deck
 
 | Mode | How it plays |
 |---|---|
-| 🎯 **Match** | Pair every term with its definition against the clock |
-| 🧗 **Climb** | Answer right to climb 8 glowing steps — wrong answer drops you |
-| 🃏 **Memory** | Flip-card pairs, fewest moves wins |
+| **Match** | Pair every term with its definition against the clock |
+| **Climb** | Answer right to climb 8 paper steps — wrong answer drops you |
+| **Memory** | Flip-card pairs, fewest moves wins |
 
 Plus 3 built-in sample decks (Spanish basics, Science sprint, World capitals) so the first 10 seconds work before you paste anything.
 
-## 📝 Input formats
+## Input formats
 
 ```text
 hola: hello
