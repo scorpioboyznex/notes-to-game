@@ -1,14 +1,15 @@
 {
   "dependencies": {
+    "motion": "^15.0.3",
     "next": "15.5.29",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
   "description": "Paste your notes. Play them in 10 seconds.",
   "devDependencies": {
-    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0",
     "@types/react": "^19.1.0",
-    "@types/node": "^22.0.0"
+    "typescript": "^5.7.0"
   },
   "name": "notes-to-game",
   "private": true,

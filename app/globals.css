@@ -130,3 +130,41 @@ footer b{font-family:var(--serif);font-style:italic;font-weight:480;color:var(--
   footer{grid-template-columns:1fr;gap:14px}
   .foot-brand{grid-column:1}
 }
+
+/* --- fix pass 22 Dec: review defects, UI/UX Pro Max touch/a11y floor, hallmark overflow-x clip --- */
+html,body{overflow-x:clip}
+main{min-width:0}
+h1 em{text-underline-offset:.22em;text-decoration-skip-ink:none}
+.tape{background:linear-gradient(93deg,rgba(240,220,170,.32),rgba(232,205,150,.22));opacity:.75;top:-11px;height:24px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+nav a,.textbtn{min-height:44px;display:inline-flex;align-items:center}
+.samples button{min-height:44px;display:inline-flex;align-items:center}
+.tab{position:relative;min-height:48px}
+.tab-bg{position:absolute;inset:0;background:var(--paper);border-radius:6px 6px 0 0}
+.tab-label{position:relative;display:flex;gap:10px;align-items:baseline}
+.tab.active{background:transparent}
+.card{align-items:center}
+.paste-cta{display:none}
+footer{display:block}
+.foot-line{font-family:var(--serif);font-size:21px;font-weight:380;line-height:1.45;color:#dfe3ec;max-width:760px;margin:0 0 22px}
+.foot-brand{border-top:1px solid var(--line);padding-top:18px}
+.stairs{flex-direction:row;align-items:flex-end;height:158px;gap:6px}
+.step{flex:1;min-width:0;height:auto;justify-content:center;align-items:flex-end;padding:0 0 7px;transform:none;border-radius:3px 3px 0 0;position:relative}
+.step:nth-child(even){transform:none}
+.summit{position:absolute;top:-26px;right:0;margin:0;white-space:nowrap;color:var(--paper);font-size:14px}
+.climber{position:absolute;top:-13px;left:50%;width:11px;height:11px;margin-left:-6px;border-radius:50%;background:var(--neon);box-shadow:0 0 14px rgba(56,189,248,.8)}
+@media(max-width:640px){
+  .paste-cta{display:inline-flex;align-items:center;min-height:44px;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--paper);text-decoration:underline;text-decoration-color:rgba(56,189,248,.75);text-underline-offset:.2em}
+  .tabs{flex-wrap:nowrap;max-width:100%}
+  .tab{padding:10px 8px;font-size:15.5px;min-height:46px}
+  .tab-label{gap:5px}
+  .tab-tools{gap:6px;margin-left:auto}
+  .tab-tools .textbtn{min-width:44px;min-height:44px;justify-content:center}
+  .sheet{width:calc(100% - 10px)}
+  .grid{min-width:0}
+  .card{min-width:0;overflow-wrap:break-word}
+  .stairs{height:128px;gap:4px}
+  .summit{font-size:12px}
+}
+@media(max-width:640px){.tab small{display:none}.tab{padding:10px 12px}.tabs{gap:6px}}
+
+@media(max-width:640px){.hero{padding:28px 0 22px}.stage{gap:28px}}
