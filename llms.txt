@@ -1,0 +1,2 @@
+# notes-to-game
+Paste your notes. Play them in 10 seconds. Free open-source web app turning your own notes into Match, Climb and Memory study games. No account, no upload, no ads. Export one offline HTML file.
